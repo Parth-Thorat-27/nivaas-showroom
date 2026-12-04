@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17231e">
+  <meta name="description" content="Walk through the Nivaas villa, watch each room light up, and discover the devices that bring it together.">
+  <title>Inside the villa | Nivaas home tour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/tour.css">
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/commerce.js"></script>
+  <script defer src="js/tour.js"></script>
+</head>
+<body class="film-page">
+  <a class="skip" href="#tour-end">Skip the walkthrough</a>
+  <main>
+    <section class="journey" aria-label="Scroll through the villa" id="journey">
+      <div class="screen" id="screen">
+  <header class="film-header"><div class="wrap film-nav">
+    <a class="brand" href="index.html" aria-label="Nivaas Smart Home, home">
+      <svg width="39" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M3 37V17L20 4l20 15v18L21 22v15L8 27" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 21l10-8 13 10" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+      <span>NIVAAS<small>SMART HOME</small></span>
+    </a>
+    <nav aria-label="Tour navigation"><button id="map-open" class="nav-map" type="button"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h18v18H3zM3 10h8V3m0 7v6m0-2h10"/></svg>Floor plan</button><a href="index.html#shop">Collection</a><a href="tour-3d.html" class="model-link">3D controls</a></nav>
+    <button class="bag" id="openCart" aria-label="Open shortlist" aria-haspopup="dialog">
+      <svg width="21" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4V4Z" stroke-linejoin="round"/></svg><span class="shortlist-label">Shortlist</span><b id="count"></b>
+    </button>
+  </div></header>
+        <div class="film-frame">
+          <img id="room-poster" class="backdrop" src="assets/tour/stills/garden-on.webp" fetchpriority="high" alt="The illuminated villa and garden at dusk">
+          <div id="video-slot" aria-hidden="true"></div>
+          <div class="frame-toolbar">
+            <span class="walk-caption" id="walk-caption" hidden></span>
+          <div class="media-tools">
+            <button type="button" id="motion" aria-label="Pause background video" title="Pause background video"><span aria-hidden="true" class="motion-icon"></span></button>
+            <button type="button" id="expand" hidden aria-label="Enter fullscreen" title="Enter fullscreen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
+          </div>
+          </div>
+        </div>
+        <div class="film-content wrap">
+          <div class="film-caption">
+            <p class="plate-label">The villa tour <span id="chapter-count">01 / 07</span></p>
+            <h1 id="room-title">The <em>garden</em></h1>
+          </div>
+          <p id="room-summary">Facade lights pick out the planting along the path. Beyond it, the pool glows at dusk.</p>
+          <div class="film-actions">
+            <button type="button" id="light-switch"><span class="switch-track" aria-hidden="true"></span><span id="light-label">View lights off</span></button>
+            <button type="button" id="shop-room">Room devices</button>
+          </div>
+        </div>
+        <div class="dock wrap">
+          <span class="scroll-cue"><i aria-hidden="true"></i>Scroll to explore</span>
+          <nav id="chapters" class="chapter-list" aria-label="Choose a room"></nav>
+        </div>
+      </div>
+      <div class="stops" id="stops" aria-hidden="true">
+        <div id="s0"></div><div id="s1"></div><div id="s2"></div><div id="s3"></div><div id="s4"></div><div id="s5"></div><div id="s6"></div>
+      </div>
+    </section>
+    <section class="tour-end" id="tour-end">
+      <img src="assets/tour/stills/villa.webp" width="1920" height="1072" loading="lazy" alt="An aerial view of the entire illuminated home">
+      <div><h2>Plan your <em>own rooms.</em></h2>
+      <p>Choose the lights, switches and controls you would like in your own rooms.</p>
+      <a class="button dark" href="index.html#shop">Explore the collection</a>
+      <button id="guided" type="button">Watch the guided film</button></div>
+    </section>
+  </main>
+  <dialog id="room-map" class="tour-dialog" aria-labelledby="map-title">
+    <div class="dialog-head"><h2 id="map-title">Villa floor plan</h2><button type="button" class="dismiss" aria-label="Close floor plan">&times;</button></div>
+    <div class="plan-layout"><div class="plan-image"><img src="assets/tour/stills/floor-plan.webp" loading="lazy" fetchpriority="low" width="1920" height="1072" alt="Overhead layout of the rooms, garden path and pool"><div id="map-pins"></div></div>
+    <nav class="map-index" id="map-index" aria-label="Jump to a room"></nav></div>
+  </dialog>
+  <dialog id="room-shop" class="tour-dialog" aria-labelledby="devices-heading">
+    <div class="dialog-head"><div><p class="eyebrow"><span></span>Devices in this scene</p><h2 id="devices-heading">In the garden</h2></div><button class="dismiss" aria-label="Close devices">&times;</button></div>
+    <div id="room-products" class="room-products"></div><p id="room-message" role="status"></p>
+    <div class="room-actions"><button type="button" class="button dark" data-open-shortlist>View shortlist</button><a class="model-link" href="tour-3d.html">Try the 3D controls</a></div>
+  </dialog>
+  <footer><div class="wrap"><a href="index.html">Nivaas Smart Home</a><a href="index.html#shop">Browse the collection</a><a href="index.html#contact">Plan your home</a></div></footer>
+  <div id="veil"></div>
+  <aside id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" inert>
+    <div class="ah"><h2 id="cart-title">Your shortlist</h2><button class="x" id="closeCart" aria-label="Close shortlist">&times;</button></div>
+    <div id="items"></div><div class="af"><div class="tot"><span>Estimated total</span><strong id="total">&#8377;0</strong></div><p class="estimate-note">Sample device prices include GST. Installation is quoted separately.</p><button class="button dark" id="checkout">Build project brief</button></div>
+  </aside>
+  <div id="toast" role="status"></div>
+</body>
+</html>
+

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive home tour | Nivaas Smart Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl" aria-label="3D tour of a smart home"></canvas>
+<div id="load"><div><b>Building your home…</b><div id="lbar"><i></i></div></div></div>
+<div id="hs"></div>
+<nav><div class="in">
+  <a class="logo" href="index.html"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFB547" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></i>Nivaas Smart</a>
+  <div class="links"><a id="film-return" href="tour.html">Filmed tour</a><a href="index.html#shop">Collection</a><a href="index.html#how">Our approach</a><a href="index.html#contact">Project brief</a></div>
+  <button class="cartb" id="openCart" aria-label="Open shortlist">Shortlist<b id="count">0</b></button>
+</div></nav>
+<div id="rail" aria-label="Rooms"></div>
+
+<main class="story">
+  <section class="sec hero" id="s0"><div class="panel">
+    <p id="graphics-note" hidden>Your browser is showing room photos. You can still try the device controls below or <a href="tour.html">watch the filmed tour</a>.</p>
+    <h1>Step inside a home that answers to you</h1>
+    <p>Scroll to walk from the garden to the bedroom. Every light, lock and curtain you pass is live — tap it to switch it.</p>
+    <div class="chips" data-room="0"></div>
+    <div class="cue"><span></span>Scroll to walk in</div><p><a href="tour.html">Back to the filmed tour</a></p>
+  </div></section>
+  <section class="sec r" id="s1"><div class="panel">
+    <p class="k">Front door</p><h2>Your door knows you</h2>
+    <p>Fingerprint, PIN, card or phone. Keep scrolling and it unlocks as you arrive, then locks itself behind you.</p>
+    <div class="chips" data-room="1"></div><div class="mp" data-prods="lock,cob"></div>
+  </div></section>
+  <section class="sec" id="s2"><div class="panel">
+    <p class="k">Entrance</p><h2>One tap to welcome you home</h2>
+    <p>The glass switch panel by the door runs a welcome scene: entrance spots and living-room lights come on together.</p>
+    <div class="chips" data-room="2"></div><div class="mp" data-prods="switch,cob"></div>
+  </div></section>
+  <section class="sec r" id="s3"><div class="panel">
+    <p class="k">Living room</p><h2>Light the room for the moment</h2>
+    <p>Curtains that open with the sun, a slim panel light for evenings, COB spots for art and a glowing strip behind the TV.</p>
+    <div class="chips" data-room="3"></div><div class="mp" data-prods="curtain,panel,cob,strip"></div>
+  </div></section>
+  <section class="sec" id="s4"><div class="panel">
+    <p class="k">Bedroom</p><h2>Wind down without getting up</h2>
+    <p>Dim the pendant lights, draw the curtains and leave a soft glow under the bed for night-time steps.</p>
+    <div class="chips" data-room="4"></div>
+    <div class="rng"><span>Dimmer</span><input id="bdimv" type="range" min="5" max="100" value="60" aria-label="Bedside dimmer level"><output id="bdo">60%</output></div>
+    <div class="mp" data-prods="dimmer,curtain,panel,strip"></div>
+  </div></section>
+  <section class="sec r" id="s5"><div class="panel">
+    <p class="k">Washroom</p><h2>Hot water before you walk in</h2>
+    <p>A smart switch module schedules the geyser, the mirror light comes on to your touch and shower spots stay splash-safe.</p>
+    <div class="chips" data-room="5"></div><div class="mp" data-prods="switch,panel,cob"></div>
+  </div></section>
+  <section class="sec" id="s6"><div class="panel">
+    <p class="k">Whole home</p><h2>Every room, one app</h2>
+    <p id="cnt"></p>
+    <div class="row" id="scenes"></div>
+    <div class="row"><button class="pill" id="day" aria-pressed="false">Daylight view</button></div>
+    <a class="btn" href="index.html?collection=All#shop">Browse all devices</a>
+  </div></section>
+</main>
+
+<div class="solid"><section class="band"><div class="inn">
+<h2 class="t">Find the devices from the tour</h2><p class="lede">Explore the collection and put together a plan for your own home.</p>
+<a class="btn" href="index.html#shop">Browse devices</a>
+</div></section></div>
+<div id="veil"></div>
+<aside id="cart" role="dialog" aria-modal="true" aria-label="Shortlist" inert><div class="ah"><h3>Your shortlist</h3><button class="x" id="closeCart" aria-label="Close shortlist">×</button></div><div id="items"></div>
+<div class="af"><div class="tot"><span>Estimated total</span><span id="total">₹0</span></div><p>Sample device prices include GST. Installation is quoted separately.</p><button class="btn" id="checkout" style="justify-content:center">Build project brief</button></div></aside>
+<div id="toast" role="status"></div>
+
+<!-- UI, shop, cart and scroll logic -->
+<script src="js/catalog.js"></script>
+<script src="js/commerce.js"></script>
+<script src="js/app.js"></script>
+<!-- Three.js r165, bundled locally in js/vendor -->
+<script type="importmap">{"imports":{"three":"./js/vendor/three/build/three.module.js","three/addons/":"./js/vendor/three/addons/"}}</script>
+<!-- 3D house scene -->
+<script type="module">import('./js/scene.js').catch(window.NV.showRoomPhotos);</script>
+</body>
+</html>
+

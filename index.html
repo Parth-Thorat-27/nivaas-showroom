@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17211e">
+  <meta name="description" content="Explore lighting, security and comfort for a connected home. Tour the Nivaas smart home, discover devices and plan your rooms.">
+  <title>Nivaas | Smart Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/home.css">
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/commerce.js"></script>
+  <script defer src="js/home.js"></script>
+</head>
+<body class="showroom">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="nav-shell wrap">
+      <a class="brand" href="#s0" aria-label="Nivaas Smart Home, home">
+        <svg width="39" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M3 37V17L20 4l20 15v18L21 22v15L8 27" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 21l10-8 13 10" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+        <span>NIVAAS<small>SMART HOME</small></span>
+      </a>
+      <nav class="nav-links" id="navigation" aria-label="Main navigation">
+        <a href="#solutions">Solutions</a><a href="tour.html">Home tour</a><a href="#shop">Collection</a><a href="#how">Our approach</a><a class="menu-contact" href="#contact">Plan your home</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="bag" type="button" id="openCart" aria-label="Open shortlist" aria-haspopup="dialog">
+          <svg width="21" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4V4Z" stroke-linejoin="round"/></svg><span class="shortlist-label">Shortlist</span><b id="count">0</b>
+        </button>
+        <a class="nav-contact" href="#contact">Plan your home</a>
+        <button class="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="showcase" id="s0" aria-labelledby="hero-title">
+      <picture>
+        <source id="phone-scene" media="(max-width: 550px)" srcset="assets/tour/stills/villa-small.webp">
+        <img class="hero-image" id="hero-image" src="assets/tour/stills/villa.webp" srcset="assets/tour/stills/villa-small.webp 820w, assets/tour/stills/villa.webp 1920w" sizes="100vw" width="1920" height="1072" fetchpriority="high" alt="An elevated view of the illuminated villa and pool at dusk">
+      </picture>
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow on-image"><span></span>Smart home automation</p>
+          <h1 id="hero-title">A home that<br><em>knows you.</em></h1>
+          <p class="hero-summary">From the lights at your gate to the curtains in your bedroom, bring your home together in one touch.</p>
+          <div class="hero-actions">
+            <a class="button brass" id="enter-tour" href="tour.html#s0">Tour the villa</a>
+            <a class="tour-link" href="#shop">Browse devices</a>
+          </div>
+        </div>
+        <div class="scene-bar">
+          <div class="scene-caption" aria-live="polite" aria-atomic="true"><span class="scene-number"><b id="scene-number">01</b> / 03</span><span id="scene-caption">The residence at dusk</span></div>
+          <div class="scene-picker" role="group" aria-label="Choose a scene">
+            <button type="button" data-scene="residence" aria-pressed="true">Exterior</button>
+            <button type="button" data-scene="living" aria-pressed="false">Living room</button>
+            <button type="button" data-scene="bedroom" aria-pressed="false">Bedroom</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="solutions">
+      <p class="eyebrow"><span></span>Our solutions</p>
+      <div class="section-intro">
+        <h2>Explore by <em>solution.</em></h2>
+        <p>Start with the part of your day you want to make easier. Each system can grow with your home.</p>
+      </div>
+      <div class="solutions-grid">
+        <a class="solution" href="#shop" data-category-link="Lighting">
+          <img loading="lazy" src="assets/scenes/living-small.webp" width="820" height="547" alt="Recessed lighting above a teak-lined living room">
+          <div><h3>Architectural lighting</h3><p>Layer ceiling spots, cove lights and dimmers for reading, dining or winding down.</p><span class="text-link">Explore lighting</span></div>
+        </a>
+        <a class="solution" href="#shop" data-category-link="Control">
+          <img loading="lazy" src="assets/scenes/keypad-small.webp" width="820" height="547" alt="Glass touch controls set into a stone wall">
+          <div><h3>Whole-home control</h3><p>Bring lights and appliances onto one wall panel and save the settings you use together.</p><span class="text-link">Explore controls</span></div>
+        </a>
+        <a class="solution" href="#shop" data-category-link="Comfort">
+          <img loading="lazy" src="assets/scenes/bedroom-small.webp" width="820" height="547" alt="Full-height bedroom curtains overlooking a garden at dusk">
+          <div><h3>Curtains &amp; shading</h3><p>Let the morning light in on a schedule and draw the curtains for privacy at dusk.</p><span class="text-link">Explore comfort</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="collection" id="shop"><div class="section wrap">
+      <p class="eyebrow"><span></span>The collection</p>
+      <div class="section-intro"><h2>Choose your <em>devices.</em></h2><p>Save devices to a shortlist and download an estimate for your installer. Images are illustrative. Sample prices include GST.</p></div>
+      <div class="collection-tools"><div id="tabs" class="tabs" role="group" aria-label="Filter devices"></div><p id="results" role="status"></p></div>
+      <div class="product-grid" id="grid"></div>
+      <button class="button more" id="show-all" type="button" aria-controls="grid">Browse all devices</button>
+    </div></section>
+
+    <section class="approach" id="how">
+      <div class="approach-image"><img loading="lazy" src="assets/scenes/keypad.webp" srcset="assets/scenes/keypad-small.webp 820w, assets/scenes/keypad.webp 1536w" sizes="(max-width: 700px) 100vw, 48vw" width="1536" height="1024" alt="A close view of a flush-mounted touch switch in a limestone hallway"></div>
+      <div class="approach-copy"><p class="eyebrow on-image"><span></span>Our approach</p><h2>From the first switch<br>to <em>move-in day.</em></h2>
+        <dl><dt>Plan the rooms</dt><dd>Choose the devices and scenes that fit your wiring, layout and daily routines.</dd>
+        <dt>Fit and configure</dt><dd>Installers wire the modules, mount locks and cameras, and pair each device with the app.</dd>
+        <dt>Make it yours</dt><dd>Adjust a scene, set a schedule or use the wall panel when your phone is out of reach.</dd></dl>
+      </div>
+    </section>
+
+    <section class="section wrap contact" id="contact">
+      <div><p class="eyebrow"><span></span>Plan your home</p><h2>Build your <em>project brief.</em></h2><p>Download a text file with your selected devices, estimated prices and room notes to share with your installer. Contact details are optional.</p></div>
+      <noscript><p>Enable JavaScript to select devices and download your project brief.</p><style>#form {display:none}</style></noscript>
+      <form id="form">
+        <div id="brief-selection" class="brief-card" hidden>
+          <div class="brief-head"><h3>Your shortlist</h3><button type="button" data-open-shortlist>Edit devices</button></div>
+          <ul id="brief-lines"></ul><p class="brief-total">Estimated device total <strong id="brief-total"></strong></p>
+        </div>
+        <div class="two"><label>Your name<input id="fn" name="name" autocomplete="name"></label><label>Phone<input id="fp" name="phone" type="tel" autocomplete="tel"></label></div>
+        <div class="two"><label>City<input id="fc" name="city" autocomplete="address-level2"></label><label>Home type<select id="ft" name="homeType"><option value="">Select home type</option><option>Apartment</option><option>Villa</option><option>Office</option></select></label></div>
+        <label>What would you like to automate?<textarea id="fm" name="notes" rows="3" placeholder="Rooms, lighting scenes or devices you have in mind"></textarea></label>
+        <button class="button dark" type="submit">Download project brief</button><p id="fmsg" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="#s0">Nivaas Smart Home</a><span>&copy; 2026 Nivaas Smart Home</span><a href="tour.html">Interactive home tour</a></div></footer>
+
+  <div id="veil"></div>
+  <aside id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" inert>
+    <div class="ah"><h2 id="cart-title">Your shortlist</h2><button class="x" id="closeCart" aria-label="Close shortlist">&times;</button></div>
+    <div id="items"></div><div class="af"><div class="tot"><span>Estimated total</span><strong id="total">&#8377;0</strong></div><p class="estimate-note">Sample device prices include GST. Installation is quoted separately.</p><button class="button dark" id="checkout">Build project brief</button></div>
+  </aside>
+  <div id="toast" role="status"></div>
+</body>
+</html>
